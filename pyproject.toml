@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comfyui-xapikey"
+description = "ComfyUI Custom Nodes for X-APIKEY (x-apikey.com) — Unified 4K Image Generation, OpenAI-compatible LLM Prompt Enhancer & XVoice Studio TTS with one pay-as-you-go API key"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+keywords = [
+  "comfyui",
+  "comfyui-nodes",
+  "comfyui-custom-nodes",
+  "x-apikey",
+  "image-generation",
+  "4k-image",
+  "tts",
+  "text-to-speech",
+  "openai-compatible",
+  "llm"
+]
+dependencies = [
+  "Pillow>=9.0.0",
+  "numpy>=1.22.0"
+]
+
+[project.urls]
+Repository = "https://github.com/thieuhoangviet/ComfyUI-XAPIKEY"
+Homepage = "https://x-apikey.com"
+"Bug Tracker" = "https://github.com/thieuhoangviet/ComfyUI-XAPIKEY/issues"
+
+[tool.comfy]
+PublisherId = "thieuhoangviet"
+DisplayName = "ComfyUI-XAPIKEY (Unified LLM, 4K Image & XVoice TTS)"
+Icon = ""

@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & packaging
+.venv/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Local secrets & environment files
+.env
+.env.*
+*.local.*
+
+# Generated audio/image outputs during local standalone runs
+output/
+*.mp3
+*.wav
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
